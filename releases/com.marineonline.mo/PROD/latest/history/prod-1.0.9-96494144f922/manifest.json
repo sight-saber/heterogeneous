@@ -1,0 +1,160 @@
+{
+  "appId": "com.marineonline.mo",
+  "environment": "PROD",
+  "channel": "latest",
+  "schemaVersion": 1,
+  "releaseId": "prod-1.0.9-96494144f922",
+  "updateType": "app",
+  "appVersion": "1.0.9",
+  "staticVersion": "1.0.0",
+  "bundledStaticVersion": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "minSupportedAppVersion": "1.0.0",
+  "previousVersion": {
+    "releaseId": "prod-1.0.8-99ba7d72d5db",
+    "appVersion": "1.0.8",
+    "staticVersion": "1.0.0"
+  },
+  "rollbackTarget": null,
+  "rollbackReason": null,
+  "mandatory": {
+    "app": false,
+    "static": false
+  },
+  "mandatoryReason": {
+    "app": null,
+    "static": null
+  },
+  "assets": {
+    "app": [
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "format": "zip",
+        "path": "app/1.0.9/darwin/arm64/Middle-Office-1.0.9-arm64-mac.zip",
+        "size": 125096783,
+        "sha512": "iTvADcXdNP0YHSPMr/OdC+ZCOmXRV+iowVEjSKrPW3gkVvfug56aRvwo/+obXLRdvAFs0ZDah+WBU8ZpVp0IGA=="
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "format": "deb",
+        "path": "app/1.0.9/linux/x64/Middle-Office-1.0.9-linux-amd64.deb",
+        "size": 108324328,
+        "sha512": "F4BY2JvRk+YZGLZmpCG0ppE6TjeZ+zbGZD75xItv9mHFxDUwMEHr8Dqb1yIvW2skKgmRz3b75AcAy75ojFevmA=="
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "path": "app/1.0.9/linux/x64/Middle-Office-1.0.9-linux-x86_64.AppImage",
+        "size": 134125710,
+        "sha512": "v6cxXYOD8rdIAGvRQet70Y6ytph+NogHjHkr0+aw4ZBcUC8R1qk6bBC5jfTq0yk+Oq3u8fHrRM9V0deEjpYmxQ=="
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "format": "rpm",
+        "path": "app/1.0.9/linux/x64/Middle-Office-1.0.9-linux-x86_64.rpm",
+        "size": 97300093,
+        "sha512": "uELyDvwhL8F7++5hs6dF57J+T/cSQCpniBbyPl5+K57y0LuAPZWECKRZr1QlwGdZ5yUnWIBGKdPlm5Dgp+x3VA=="
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "format": "dmg",
+        "path": "app/1.0.9/darwin/arm64/Middle-Office-1.0.9-mac-arm64.dmg",
+        "size": 126743234,
+        "sha512": "h0OBS5z7ziucP5qbBOslL5AuRCq/rk4P14ph9QFSxZnYlPX/ev2mvSW8Y8MciowOu77o4KZ27G5TE/0NauqETQ=="
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "format": "dmg",
+        "path": "app/1.0.9/darwin/x64/Middle-Office-1.0.9-mac-x64.dmg",
+        "size": 133893887,
+        "sha512": "SSPdp59t4XN6tcY61NQjx9AfHJDOjaXdlzhF8xbKpI0QsTCpQ6uHW7KWC6HZ0TAEZGnTK+RAnwfeUUzqEwUPKw=="
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "format": "zip",
+        "path": "app/1.0.9/darwin/x64/Middle-Office-1.0.9-mac.zip",
+        "size": 132420588,
+        "sha512": "CDYc0230vD+21OBHfuFhIk6VGaL1aLlKLR+E1YvhOkqg/ELqh4vAOimRZ/oXG4ka3GxkzTJQKMK/yOHYiUuKog=="
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "format": "exe",
+        "path": "app/1.0.9/win32/x64/Middle-Office-1.0.9-win-x64-Setup.exe",
+        "size": 128783718,
+        "sha512": "qdfiJHk2bX9c2HG6FEU0sYZwIxq8xC4sV8FMFWPdDVYJDCaLhxSg2lW7W/SDiL/hfkjdw73UztKLBXUnMjzXFw=="
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "format": "appx",
+        "path": "app/1.0.9/win32/x64/Middle-Office-1.0.9-win-x64.appx",
+        "size": 172241764,
+        "sha512": "ziE1z4OShZOWvFOx0owkcfFHzztBVltdKwzvsLJEWI9vq7b2R4UiUz8JcCAouJgsNsJK8PLef1wvnOiqCXsQng=="
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "format": "msi",
+        "path": "app/1.0.9/win32/x64/Middle-Office-1.0.9-win-x64.msi",
+        "size": 134810781,
+        "sha512": "tSvVq4bwtKq6MBXscPmdJM5klaxGo0YH4ATsG+dW2Hilz7rehYuSjCHApwvQiTOBHw1qPn5kZ3hbVfHP9Q2Dtg=="
+      }
+    ],
+    "static": null,
+    "update": [
+      {
+        "path": "updates/1.0.9/latest-linux.yml",
+        "size": 1068,
+        "sha512": "kLQLT10Asy2NhDD9EGlUqFL3PCehbAGx48wgqwkH/6IQERR8tVruyVMS1fVM9gOl94L/Q83t6nNI/HVXmMt9Xw=="
+      },
+      {
+        "path": "updates/1.0.9/latest-mac.yml",
+        "size": 754,
+        "sha512": "aSq8oGbhWIKd/4iGmLM6YxBCI5UfHa5/Hax/V16KIjwBPQQlor/yoQVh7rb4XyyyLcPp895npOSwJ0+ccge2Kw=="
+      },
+      {
+        "path": "updates/1.0.9/latest.yml",
+        "size": 371,
+        "sha512": "l4Pggim2192ET1NSjFupv/VFgbNKOGnb2NbJZinzAD3n1g2Z5kAaggxIHksd1K9pXagDEsHfSVeuUWdDPmqBGw=="
+      },
+      {
+        "path": "updates/1.0.9/Middle-Office-1.0.9-arm64-mac.zip.blockmap",
+        "size": 132538,
+        "sha512": "56oDvD4BJzrQ2BSOCGnjYVyCAR5Dy8u2F96hObR/EFAcvZN+Kot+/rtfOPKqtve7OpTRGbNMzJB/YtYml29OAw=="
+      },
+      {
+        "path": "updates/1.0.9/Middle-Office-1.0.9-mac.zip.blockmap",
+        "size": 141039,
+        "sha512": "iZECCUGCO1qK37EwNy5VLeCIBEFYA1JAs8UHoFcE9QUXN4qeEvm4uix2QO/l14jcQ+c1nJdtwn4H2gGTEvsz0w=="
+      },
+      {
+        "path": "updates/1.0.9/Middle-Office-1.0.9-win-x64-Setup.exe.blockmap",
+        "size": 135528,
+        "sha512": "nYm9Aw6FlQ6n6pBAd5OA/gHY1dcFiCnS9OFP4PjeARph8ye2EMDanbIHi8NH5riHdepmtx/PFxxvfPKpuzbo1Q=="
+      },
+      {
+        "path": "updates/1.0.9/release-record.json",
+        "size": 6232,
+        "sha512": "S8HKwGWNMWizctLQe9LwdCkTxGYW2W7MpJMpJh70J3VOS3qE0QoyADheqSt9CJZqZpLMVGOr45HUeTBM3uH0pw=="
+      },
+      {
+        "path": "updates/1.0.9/SHA256SUMS.txt",
+        "size": 1572,
+        "sha512": "t18qFIik6opfjfKwfGpeCru1cBsJRXxFrR0dcPg+O+Xkb2YScbzUcbzKFuLycdoKNhZN4hiq/wEecNlyEs/0wg=="
+      },
+      {
+        "path": "updates/1.0.9/SHA512SUMS.txt",
+        "size": 2596,
+        "sha512": "xHL+Il51Cu0s2vfZHmbsNJ1sBSxZL09SsQUEVeTT0XN0lI4eHbLNNgJ0JvqTmCtuYk12UuqHJAXNAlvcn0VZDA=="
+      }
+    ]
+  }
+}
