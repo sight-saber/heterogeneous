@@ -1,0 +1,10 @@
+{
+  "appId": "com.marineonline.mo",
+  "environment": "PROD",
+  "channel": "latest",
+  "schemaVersion": 1,
+  "revision": 1,
+  "releaseId": "prod-1.0.0-daf7afa7b6d3",
+  "historyPath": "history/prod-1.0.0-daf7afa7b6d3/manifest.json",
+  "sha256": "e1f4fbbfdf74b8bef95b890f479f5c323a984ba69bf83dea26be589727a37c96"
+}
